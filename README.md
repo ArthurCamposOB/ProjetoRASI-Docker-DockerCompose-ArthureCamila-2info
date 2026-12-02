@@ -12,7 +12,7 @@ https://github.com/CesarAugusto88/RAS-Docker
 ## Integrantes
 
 - Arthur Campos
-- [Nome completo da integrante, se houver]
+- Camila Corrêa
 
 **Instituição:** IFSP — Campus Campos do Jordão  
 **Curso/Turma:** 2º Informática  
